@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.9.1] - 2026-12-17
+
+### Fixed
+
+- Avoid a null reference when the request has no `Content-Type` header.
+
 ## [1.9.0] - 2026-06-26
 
 ### Added

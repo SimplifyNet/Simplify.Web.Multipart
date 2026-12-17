@@ -20,7 +20,7 @@ public class HttpMultipartFormModelBinder : IModelBinder
 	/// <param name="args">The <see cref="ModelBinderEventArgs{T}" /> instance containing the event data.</param>
 	public async Task BindAsync<T>(ModelBinderEventArgs<T> args)
 	{
-		if (!args.Context.Request.ContentType.Contains("multipart/form-data"))
+		if (args.Context.Request.ContentType?.Contains("multipart/form-data") != true)
 			return;
 
 		if (!typeof(MultipartModel).IsAssignableFrom(typeof(T)))
