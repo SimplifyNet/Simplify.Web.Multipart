@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.2] - 2026-12-17
+
+### Dependencies
+
+- Simplify.Web bump to 5.8.1
+- HttpMultipartParser bump to 10.0.1
+
 ## [1.9.1] - 2026-12-17
 
 ### Fixed

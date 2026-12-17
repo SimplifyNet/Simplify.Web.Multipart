@@ -7,7 +7,7 @@
 		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
 		<GenerateDocumentationFile>true</GenerateDocumentationFile>
 
-		<Version>1.9.1</Version>
+		<Version>1.9.2</Version>
 
 		<Authors>Simplify community</Authors>
 		<Product>Simplify</Product>
@@ -25,8 +25,8 @@
 		<PackageReleaseNotes>See https://github.com/SimplifyNet/Simplify.Web.Multipart/tree/master/src/Simplify.Web.Multipart/CHANGELOG.md for details</PackageReleaseNotes>
 	</PropertyGroup>
 	<ItemGroup>
-		<PackageReference Include="Simplify.Web" Version="5.3.0" />
-		<PackageReference Include="HttpMultipartParser" Version="10.0.0" />
+		<PackageReference Include="Simplify.Web" Version="5.8.1" />
+		<PackageReference Include="HttpMultipartParser" Version="10.0.1" />
 	</ItemGroup>
 	<ItemGroup>
 		<None Include="..\..\images\icon.png" Pack="true" Visible="false" PackagePath="" />
